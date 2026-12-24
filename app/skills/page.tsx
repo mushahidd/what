@@ -38,9 +38,15 @@ export default function SkillsPage() {
 
   const tools = [
     { name: 'Git & GitHub', category: 'Version Control' },
+    { name: 'Electron', category: 'Desktop Framework' },
+    { name: 'electron-builder', category: 'Desktop Packaging' },
     { name: 'FastAPI', category: 'Backend Framework' },
     { name: 'React / Next.js', category: 'Frontend' },
+    { name: 'TanStack Query', category: 'Data Fetching & Cache' },
     { name: 'PostgreSQL / SQLite', category: 'Database' },
+    { name: 'Prisma', category: 'ORM' },
+    { name: 'TipTap', category: 'Rich Text Editor' },
+    { name: 'KaTeX', category: 'Math Rendering' },
     { name: 'Supabase', category: 'Backend as a Service' },
     { name: 'Vercel / Railway', category: 'Hosting' },
   ];

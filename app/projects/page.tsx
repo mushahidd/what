@@ -10,6 +10,118 @@ import { Github, ExternalLink, Globe } from "lucide-react";
 export default function ProjectsPage() {
   const timelineData = [
     {
+      title: "Qraft",
+      content: (
+        <ProjectCard
+          title="Qraft — Offline Board Exam & Question Bank Studio"
+          kicker="Electron · React · TypeScript · SQLite · Prisma"
+          image="/projects/qraft.png"
+          url="Qraft Desktop v1.0.0 · Local Offline App"
+        >
+          <p className="text-neutral-800 dark:text-neutral-200 text-xs md:text-sm font-normal mb-4 break-words">
+            An offline-first Windows desktop exam-authoring and curriculum
+            management platform built with Electron, React, Express, Prisma, and
+            SQLite. Bundles a verified 20,968-question Karachi Board (BSEK/BIEK)
+            Question Bank across Classes IX–XII alongside 41 offline Sindh
+            Textbook Board PDFs and model papers inside a single installer.
+            Teachers can mix Question Bank items (Mathematics worked
+            examples/exercises with individual subpart selection, Islamiat
+            grouped Ayat/Ahadith, and Sections B/C custom + bank grouped
+            questions), customize &ldquo;Attempt any N&rdquo; rules and marks,
+            render mathematical equations via KaTeX and multilingual
+            Nastaliq/Naskh scripts (English, Urdu, Arabic with diacritics,
+            Sindhi RTL), export native print-ready PDFs, and manage paired
+            Answer Keys with strict Multi-Region &amp; Multi-Campus RBAC.
+          </p>
+          <ul className="list-disc pl-4 space-y-1.5 mb-4 text-xs text-muted-foreground break-words">
+            <li>
+              <span className="font-medium text-foreground">
+                100% Offline-First:
+              </span>{" "}
+              Embedded Express server, local SQLite database, and 41 bundled
+              textbook/model-paper PDFs in a self-contained Windows x64 NSIS
+              installer (~836 MB).
+            </li>
+            <li>
+              <span className="font-medium text-foreground">
+                20,968 Verified Questions (IX–XII):
+              </span>{" "}
+              192 standardized category folders with .txt/.docx (Mammoth) bulk
+              import.
+            </li>
+            <li>
+              <span className="font-medium text-foreground">
+                Grouped Questions &amp; Subparts:
+              </span>{" "}
+              Islamiat multi-Ayat groups, Math subpart selection, and mixed
+              custom + bank grouped questions with dynamic marks calculation.
+            </li>
+            <li>
+              <span className="font-medium text-foreground">
+                Multilingual &amp; Math Typography:
+              </span>{" "}
+              Bundled Noto Nastaliq Urdu, Noto Naskh Arabic, Sindhi RTL, TipTap
+              rich text editor, and KaTeX equation rendering.
+            </li>
+            <li>
+              <span className="font-medium text-foreground">
+                Native PDF Export &amp; Answer Keys:
+              </span>{" "}
+              High-res vector PDF export via Electron printToPDF, paired Answer
+              Keys, and side-pane textbook reference viewer.
+            </li>
+            <li>
+              <span className="font-medium text-foreground">
+                Multi-Region &amp; Multi-Campus RBAC:
+              </span>{" "}
+              Local JWT + bcryptjs auth with data isolation across Super Admin,
+              Regional Admin, Campus Admin, and Teacher roles.
+            </li>
+          </ul>
+          <div className="flex flex-wrap gap-2 mb-6">
+            <span className="px-2 py-1 text-xs bg-primary/10 dark:bg-secondary/20 text-primary dark:text-secondary-foreground rounded-full font-medium">
+              🖥️ Electron Desktop
+            </span>
+            <span className="px-2 py-1 text-xs bg-primary/10 dark:bg-secondary/20 text-primary dark:text-secondary-foreground rounded-full font-medium">
+              🔌 100% Offline-First
+            </span>
+            <span className="px-2 py-1 text-xs bg-primary/10 dark:bg-secondary/20 text-primary dark:text-secondary-foreground rounded-full font-medium">
+              🗄️ SQLite + Prisma
+            </span>
+            <span className="px-2 py-1 text-xs bg-primary/10 dark:bg-secondary/20 text-primary dark:text-secondary-foreground rounded-full font-medium">
+              📄 Native PDF Export
+            </span>
+            <span className="px-2 py-1 text-xs bg-primary/10 dark:bg-secondary/20 text-primary dark:text-secondary-foreground rounded-full font-medium">
+              🧮 KaTeX &amp; RTL Urdu/Arabic
+            </span>
+            <span className="px-2 py-1 text-xs bg-primary/10 dark:bg-secondary/20 text-primary dark:text-secondary-foreground rounded-full font-medium">
+              🔐 Multi-Campus RBAC
+            </span>
+          </div>
+          <div className="flex flex-wrap gap-3 mb-4">
+            <a
+              href="https://github.com/mushahidd/Qraft"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-4 py-2 bg-secondary text-secondary-foreground rounded-lg hover:shadow-lg hover:shadow-secondary/50 transition-all duration-300 font-semibold"
+            >
+              <Github size={18} />
+              View Code
+              <ExternalLink size={16} />
+            </a>
+          </div>
+          <div className="mt-4 p-4 bg-neutral-900/50 dark:bg-neutral-900 border border-secondary/30 rounded-lg">
+            <p className="text-neutral-200 dark:text-neutral-100 text-xs md:text-sm break-words">
+              <span className="font-semibold text-secondary">Tech:</span>{" "}
+              Electron, React, TypeScript, Vite, TailwindCSS, Node.js,
+              Express.js, SQLite, Prisma, TanStack Query, TipTap, KaTeX,
+              bcryptjs, JWT, Mammoth, electron-builder
+            </p>
+          </div>
+        </ProjectCard>
+      ),
+    },
+    {
       title: "StandupBot",
       content: (
         <ProjectCard
@@ -343,68 +455,6 @@ export default function ProjectsPage() {
               <span className="font-semibold text-secondary">Tech:</span>{" "}
               Next.js 14 (App Router), TypeScript, TailwindCSS, PostgreSQL,
               Prisma, NextAuth.js, OpenRouter API, Cloudinary, Pusher
-            </p>
-          </div>
-        </ProjectCard>
-      ),
-    },
-    {
-      title: "AI Exam Generator",
-      content: (
-        <ProjectCard
-          title="AI Exam Generator"
-          kicker="React · Express · PostgreSQL"
-          image="/projects/qraft.png"
-          url="qraft-gen.vercel.app"
-        >
-          <p className="text-neutral-800 dark:text-neutral-200 text-xs md:text-sm font-normal mb-4 break-words">
-            A modern full-stack web application for teachers and administrators
-            to create, manage, and export professional exam papers with AI
-            assistance. Features AI-powered question generation using Shifu AI
-            (DeepSeek), Question Bank management, PDF export, user management
-            with Google OAuth, and a fully responsive design.
-          </p>
-          <div className="flex flex-wrap gap-2 mb-6">
-            <span className="px-2 py-1 text-xs bg-primary/10 dark:bg-secondary/20 text-primary dark:text-secondary-foreground rounded-full font-medium">
-              🤖 AI-Powered
-            </span>
-            <span className="px-2 py-1 text-xs bg-primary/10 dark:bg-secondary/20 text-primary dark:text-secondary-foreground rounded-full font-medium">
-              📄 PDF Export
-            </span>
-            <span className="px-2 py-1 text-xs bg-primary/10 dark:bg-secondary/20 text-primary dark:text-secondary-foreground rounded-full font-medium">
-              🔐 Google OAuth
-            </span>
-            <span className="px-2 py-1 text-xs bg-primary/10 dark:bg-secondary/20 text-primary dark:text-secondary-foreground rounded-full font-medium">
-              📱 Responsive
-            </span>
-          </div>
-          <div className="flex flex-wrap gap-3 mb-4">
-            <a
-              href="https://qraft-gen.vercel.app"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2 bg-primary dark:bg-secondary text-primary-foreground dark:text-secondary-foreground rounded-lg hover:shadow-lg hover:shadow-primary/50 dark:hover:shadow-secondary/50 transition-all duration-300 font-semibold"
-            >
-              <Globe size={18} />
-              Live Demo
-              <ExternalLink size={16} />
-            </a>
-            <a
-              href="https://github.com/mushahidd/Qraft"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2 bg-secondary text-secondary-foreground rounded-lg hover:shadow-lg hover:shadow-secondary/50 transition-all duration-300 font-semibold"
-            >
-              <Github size={18} />
-              View Code
-              <ExternalLink size={16} />
-            </a>
-          </div>
-          <div className="mt-4 p-4 bg-neutral-900/50 dark:bg-neutral-900 border border-secondary/30 rounded-lg">
-            <p className="text-neutral-200 dark:text-neutral-100 text-xs md:text-sm break-words">
-              <span className="font-semibold text-secondary">Tech:</span> React,
-              TypeScript, Vite, TailwindCSS, Node.js, Express.js, PostgreSQL,
-              Prisma, OpenRouter API (DeepSeek), JWT, Google OAuth
             </p>
           </div>
         </ProjectCard>
